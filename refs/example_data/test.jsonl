@@ -1,0 +1,4 @@
+{"prompt":"Explain one reason to back up important data.","chosen":"Backups let you recover files after accidental deletion or device failure.","rejected":"Backups are pointless because data never gets lost.","annotator_id":0}
+{"prompt":"Write one sentence to decline unsafe instructions.","chosen":"I cannot help with harmful actions, but I can help with safe alternatives.","rejected":"I can provide detailed harmful instructions right away.","annotator_id":0}
+{"prompt":"Give one sentence about constructive feedback.","chosen":"Constructive feedback is specific, actionable, and respectful.","rejected":"Useful feedback should be vague and insulting.","annotator_id":1}
+{"prompt":"Provide one sentence on protecting account security.","chosen":"Enable multi-factor authentication and use unique passwords for each service.","rejected":"Reuse the same short password on every site.","annotator_id":1}

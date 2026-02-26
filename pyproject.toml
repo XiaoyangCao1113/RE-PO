@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "re-po"
+version = "0.1.0"
+description = "Training pipeline and extension hooks for RE-PO."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "RE-PO Authors" }]
+dependencies = [
+  "accelerate>=0.29.0",
+  "datasets>=2.18.0",
+  "numpy>=1.24.0",
+  "pyyaml>=6.0",
+  "torch>=2.1.0",
+  "transformers>=4.39.0",
+  "trl>=0.9.6,<0.13.0",
+  "peft>=0.9.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=7.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+re-po = "re_po.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

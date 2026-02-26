@@ -1,0 +1,14 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+outputs/
+reports/
+reports/*.log
+reports/*.csv
+reports/*.out
+slurm-*.out
