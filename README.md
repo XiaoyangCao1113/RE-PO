@@ -2,7 +2,7 @@
 
 Robust Enhanced Policy Optimization for LLM alignment under noisy preferences.
 
-[Paper](https://repo-alignment.github.io/assets/paper/iclr2026_conference.pdf) | [Project Page](https://repo-alignment.github.io/)
+[Paper](https://arxiv.org/abs/2509.24159) | [Project Page](https://repo-alignment.github.io/)
 
 ## What This Repository Provides
 
